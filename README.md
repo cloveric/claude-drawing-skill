@@ -10,7 +10,8 @@
   <a href="#install--安装">Install · 安装</a> &nbsp;·&nbsp;
   <a href="#quick-start--快速上手">Quick start · 快速上手</a> &nbsp;·&nbsp;
   <a href="docs/GIFS.md">Draw-on GIFs · 作画动图</a> &nbsp;·&nbsp;
-  <a href="SKILL.md">SKILL.md</a>
+  <a href="SKILL.md">SKILL.md</a> &nbsp;·&nbsp;
+  <a href="README.es.md">Español</a>
 </p>
 
 <p align="center">
